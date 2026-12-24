@@ -21,6 +21,7 @@ How will the operating system know which application should receive the incoming
 This is where the concept of a **socket** comes into the picture.
 
 ![alt text](Socket.png)
+
 Think of it as an interface between the application and the OS networking stack.
 
 Uvicorn does not directly interact with the network Interface card(NIC) or construct TCP segments. It uses sockets to communicate with the operating system's networking stack.
