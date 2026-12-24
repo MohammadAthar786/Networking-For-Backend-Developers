@@ -482,7 +482,7 @@ One subtle point: the TCP header's classic Window Size field is only 16 bits, so
 1. Checksum: checksum tells TCP whether the received bits were damaged.
 
 2.  Urgent pointer: This field (valid only if the URG control flag is set) is used to point to data that is urgently required that needs to reach the receiving process at the earliest. The value of this field is added to the sequence number to get the byte number of the last urgent byte.
-
+```text
   0                   15 16                  31
   +---------------------+---------------------+
   |     Source Port     |  Destination Port   |
@@ -501,4 +501,5 @@ One subtle point: the TCP header's classic Window Size field is only 16 bits, so
   +-------------------------------------------+
   |              Application Data             |
   +-------------------------------------------+
-
+  ```
+   
