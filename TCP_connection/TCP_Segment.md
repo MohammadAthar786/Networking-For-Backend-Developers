@@ -89,7 +89,8 @@ Finally, the web server calls the accept() function to pick up the ready connect
 
 A machine can have multiple network interfaces and multiple IP addresses simultaneously.
 
-![alt text](<Different Interface cards in Machine.png>)
+![alt text](<Different Interface cards in Machine .png>)
+
 
 ### What is 127.0.0.1?
 
