@@ -58,6 +58,7 @@ Through this operation, Uvicorn is essentially telling the OS:
 Associate my socket with the local IP address 127.0.0.1 and port 8000.
 ```
 ![alt text](<Socket binding with local ip and port.png>)
+
 This is why each listening socket needs an associated local IP address and port.
 
 ### How does this help the operating system?
@@ -70,6 +71,7 @@ The operating system maintains internal information about these sockets.
 
 Now suppose a TCP connection request arrives with destination IP 127.0.0.1 and destination port 8000.
 ![alt text](Demultiplexing.png)
+
 This process of directing incoming network traffic to the appropriate socket is known as demultiplexing.
 
 The table above is a simplified conceptual representation, not the actual internal kernel data structure.
@@ -108,6 +110,7 @@ Then you open Chrome and visit:
 http://127.0.0.1:8000/patients
 ```
 ![alt text](<Same machine communication without internet.png>)
+
 A TCP connection can be established between Chrome and Uvicorn even though both applications are running on the same machine.
 
 You don't even need an internet connection for this communication.
@@ -146,6 +149,7 @@ Now your friend can potentially access your backend using:
 http://192.168.1.10:8000/patients
 ```
 ![alt text](<Same wifi connection.png>)
+
 provided the firewall and network configuration permit the connection.
 
 
